@@ -1,0 +1,17 @@
+[PASS] python 3.13.2 on Windows-11-10.0.26200-SP0; cpu cores = 8
+[PASS] numpy 2.5.4
+[PASS] scipy 1.18.1
+[PASS] pandas 3.1.0
+[PASS] librosa 1.0.0
+[PASS] soundfile 0.14.0
+[PASS] sklearn 1.9.1
+[PASS] matplotlib 3.11.2
+[PASS] statsmodels 0.15.0
+[PASS] jpype 1.7.1
+[PASS] ffmpeg on PATH (ffmpeg 8.1.2)
+[PASS] java java version "26.0.2.1" 2026-08-18
+[PASS] infodynamics.jar lib\infodynamics.jar
+[PASS] JIDT KSG self-test MI=0.208 nats (analytic 0.223)
+[PASS] OpenFace FeatureExtraction.exe OpenFace_2.2.0_win_x64\FeatureExtraction.exe
+[PASS] OpenFace CEN patch experts (default model) 4/4 found
+[PASS] RAVDESS AV-speech clips 1440 found (expect 1440)

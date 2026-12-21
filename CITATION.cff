@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "When do voice and face share information? Lag-resolved information theory on RAVDESS"
+authors:
+  - family-names: Shah
+    given-names: Jeet
+license: GPL-3.0
+repository-code: "https://github.com/mrdetective007/face-voice-information-flow"
+date-released: 2026-12-15
+keywords:
+  - mutual information
+  - transfer entropy
+  - information theory
+  - audio-visual speech
+  - multimodal
+  - JIDT
+  - RAVDESS
+references:
+  - type: article
+    title: "JIDT: An information-theoretic toolkit for studying the dynamics of complex systems"
+    authors:
+      - family-names: Lizier
+        given-names: Joseph T.
+    journal: "Frontiers in Robotics and AI"
+    volume: 1
+    year: 2014
+    doi: 10.3389/frobt.2014.00011
+  - type: article
+    title: "The Ryerson Audio-Visual Database of Emotional Speech and Song (RAVDESS)"
+    authors:
+      - family-names: Livingstone
+        given-names: Steven R.
+      - family-names: Russo
+        given-names: Frank A.
+    journal: "PLOS ONE"
+    volume: 13
+    year: 2018
+    doi: 10.1371/journal.pone.0196391

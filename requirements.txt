@@ -1,0 +1,9 @@
+# Versions used to produce every result in results/ (Python 3.13.2, Windows 11).
+# Also needed outside pip: a Java runtime (Java 26.0.2.1 was used), ffmpeg, and the JIDT 1.6.1 jar (see README).
+numpy==2.5.4
+scipy==1.18.1
+pandas==3.1.0
+librosa==1.0.0
+soundfile==0.14.0
+JPype1==1.7.1
+matplotlib==3.11.2

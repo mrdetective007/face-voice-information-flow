@@ -1,0 +1,40 @@
+{
+ "dynamic": {
+  "H2_peak_lag_-3": {
+   "observed": 0.15752616610188877,
+   "sd_between_actors": 0.06298507836666102,
+   "MDE_80pct": 0.03815471818781193
+  },
+  "H3_mean_delta_over_lags": {
+   "observed": -0.02293430640507184,
+   "sd_between_actors": 0.032787175021328795,
+   "MDE_80pct": 0.019451375806110588,
+   "power_at_observed": 0.9135
+  },
+  "H3_per_lag_-3": {
+   "observed": -0.04541598859253331,
+   "sd": 0.05203305413467901,
+   "MDE_80pct": 0.03034520460552112
+  },
+  "note": "Observed-SD plug-in; the MDE is the smallest true actor-mean effect detected with 80% power by the sign-flip test at n=24 (alpha .05, two-sided)."
+ },
+ "static": {
+  "H2_peak_lag_-3": {
+   "observed": 0.1543077146210464,
+   "sd_between_actors": 0.04848182130937178,
+   "MDE_80pct": 0.029369023223603203
+  },
+  "H3_mean_delta_over_lags": {
+   "observed": -0.011725341648820846,
+   "sd_between_actors": 0.047954892841841255,
+   "MDE_80pct": 0.028449802149822817,
+   "power_at_observed": 0.2035
+  },
+  "H3_per_lag_-3": {
+   "observed": -0.011186665535865356,
+   "sd": 0.06482330995836873,
+   "MDE_80pct": 0.03780436564039387
+  },
+  "note": "Observed-SD plug-in; the MDE is the smallest true actor-mean effect detected with 80% power by the sign-flip test at n=24 (alpha .05, two-sided)."
+ }
+}
